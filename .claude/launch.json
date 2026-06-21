@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "portfolio",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["--yes", "serve@14", "-l", "3000", "C:\\School L3\\mijn_portfolio"],
+      "port": 3000
+    }
+  ]
+}

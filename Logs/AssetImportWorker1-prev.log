@@ -1,0 +1,2140 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.4/staging' branch; Version is '6000.4.3f1 (39d1a88d4dd1) revision 3789224'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-40W24vmytxJ3oUlYshH4i" at "2026-06-12T07:36:48.4727266Z"
+OS: 'Windows 11  (10.0.26200) Core' Language: 'en' Physical Memory: 32492 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-06-12T07:36:48Z
+
+COMMAND LINE ARGUMENTS:
+C:\Unity Download\6000.4.3f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker1
+-projectPath
+C:/Unity/Reusable Components
+-logFile
+Logs/AssetImportWorker1.log
+-srvPort
+57252
+-licensingIpc
+LicenseClient-40W24vmytxJ3oUlYshH4i
+-force-d3d12
+-job-worker-count
+9
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Unity/Reusable Components
+C:/Unity/Reusable Components
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [55972]  Target information:
+
+Player connection [55972]  * "[IP] 145.116.252.200 [Port] 0 [Flags] 2 [Guid] 3065306160 [EditorId] 3065306160 [Version] 1048832 [Id] WindowsEditor(7,RONI) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [55972] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [55972] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 9
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.4.3f1 (39d1a88d4dd1)
+[Subsystems] Discovering subsystems at path C:/Unity Download/6000.4.3f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Unity/Reusable Components/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 3070 Laptop GPU (ID=0x24dd)
+    Vendor:          NVIDIA
+    VRAM:            8020 MB
+    App VRAM Budget: 7252 MB
+    Driver:          32.0.15.6590
+Initialize mono
+Mono path[0] = 'C:/Unity Download/6000.4.3f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Unity Download/6000.4.3f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Unity Download/6000.4.3f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56708
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.18.1'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-40W24vmytxJ3oUlYshH4i"
+[Licensing::IpcConnector] LicenseClient-40W24vmytxJ3oUlYshH4i channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-roni7-6000.4.3" at "2026-06-12T07:36:49.9390705Z"
+Registering precompiled unity dll's ...
+Register platform support module: C:/Unity Download/6000.4.3f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002653 seconds.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.489 seconds
+Domain Reload Profiling: 1058ms
+	BeginReloadAssembly (157ms)
+	RebuildCommonClasses (48ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (79ms)
+	LoadAllAssembliesAndSetupDomain (268ms)
+		LoadAssemblies (152ms)
+		AnalyzeDomain (257ms)
+			TypeCache.Refresh (254ms)
+				TypeCache.ScanAssembly (238ms)
+	FinalizeReload (491ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (57ms)
+			BeforeProcessingInitializeOnLoad (101ms)
+			ProcessInitializeOnLoadAttributes (135ms)
+			ProcessInitializeOnLoadMethodAttributes (119ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              70244d83b04140ee9a25fe1a884be86d
+  Correlation Id:          ac76fc7073485a97b90445ce4f4e35c4
+  External correlation Id: 7922932005739503949
+  Machine Id:              aiAnAlX+PbXoqFPaVUb1yqMBX10=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-roni7-6000.4.3" (connect: 0.00s, validation: 0.00s, handshake: 1.34s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-roni7-6000.4.3-notifications" at "2026-06-12T07:36:51.2872776Z"
+[Licensing::Module] Licensing Background thread has ended after 2.82s
+[Licensing::Module] Licensing is initialized (took 0.35s).
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 9071960836471-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Assembly Assembly-CSharp-Editor-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor-firstpass.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-firstpass.dll not valid. Loading of assembly skipped.
+Assembly TestNewCustomAssembly.dll at Library/ScriptAssemblies/TestNewCustomAssembly.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Editor.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Editor.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.Common.Tests.dll at Library/ScriptAssemblies/UnityEditor.UI.Common.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.EditorTests.dll at Library/ScriptAssemblies/UnityEditor.UI.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.UI.Tests.dll at Library/ScriptAssemblies/UnityEngine.UI.Tests.dll not valid. Loading of assembly skipped.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.814 seconds
+Domain Reload Profiling: 1848ms
+	BeginReloadAssembly (616ms)
+		DisableScriptedObjects (5ms)
+		CreateAndSetChildDomain (40ms)
+	RebuildCommonClasses (49ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (105ms)
+	LoadAllAssembliesAndSetupDomain (242ms)
+		LoadAssemblies (348ms)
+		AnalyzeDomain (53ms)
+			TypeCache.Refresh (37ms)
+				TypeCache.ScanAssembly (26ms)
+			BuildScriptInfoCaches (9ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (819ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (225ms)
+			ProcessInitializeOnLoadAttributes (202ms)
+			ProcessInitializeOnLoadMethodAttributes (101ms)
+			AfterProcessingInitializeOnLoad (32ms)
+		AwakeInstancesAfterBackupRestoration (29ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 880 unused Assets / (365.2 KB). Loaded Objects now: 1483.
+Memory consumption went from 72.6 MB to 72.2 MB.
+Total: 9.978200 ms (FindLiveObjects: 0.175600 ms CreateObjectMapping: 0.066700 ms MarkObjects: 9.319600 ms  DeleteObjects: 0.411500 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 159908.625714 seconds.
+  path: Assets/Scripts/Editor/GameSceneCreator.cs
+  importAddress: Guid(51ea959332013e44cbfba33ad167d980) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/Editor/GameSceneCreator.cs using Guid(51ea959332013e44cbfba33ad167d980) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '11057f05432aff4f5d305e84074e31a2') in 0.0207923 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dbd3573ee8d086b0c86253acbf9bd676 DependenciesID=bff93ff916d3c1c2da0964cab49dc569 StaticDependenciesID=80e1058c51214a27220fd300bc8b07b7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 877 unused Assets / (32.0 KB). Loaded Objects now: 1485.
+Memory consumption went from 73.1 MB to 73.1 MB.
+Total: 8.563400 ms (FindLiveObjects: 0.204500 ms CreateObjectMapping: 0.091800 ms MarkObjects: 8.008100 ms  DeleteObjects: 0.257200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 877 unused Assets / (32.0 KB). Loaded Objects now: 1485.
+Memory consumption went from 73.2 MB to 73.2 MB.
+Total: 9.309000 ms (FindLiveObjects: 0.191900 ms CreateObjectMapping: 0.079000 ms MarkObjects: 8.585800 ms  DeleteObjects: 0.450100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+Assembly Assembly-CSharp-Editor-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor-firstpass.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-firstpass.dll not valid. Loading of assembly skipped.
+Assembly TestNewCustomAssembly.dll at Library/ScriptAssemblies/TestNewCustomAssembly.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Editor.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Editor.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.Common.Tests.dll at Library/ScriptAssemblies/UnityEditor.UI.Common.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.EditorTests.dll at Library/ScriptAssemblies/UnityEditor.UI.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.UI.Tests.dll at Library/ScriptAssemblies/UnityEngine.UI.Tests.dll not valid. Loading of assembly skipped.
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.431 seconds
+Domain Reload Profiling: 918ms
+	BeginReloadAssembly (204ms)
+		DisableScriptedObjects (5ms)
+		CreateAndSetChildDomain (27ms)
+	RebuildCommonClasses (44ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (59ms)
+	LoadAllAssembliesAndSetupDomain (164ms)
+		LoadAssemblies (248ms)
+		AnalyzeDomain (33ms)
+			TypeCache.Refresh (6ms)
+			BuildScriptInfoCaches (22ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (433ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (116ms)
+			ProcessInitializeOnLoadAttributes (104ms)
+			ProcessInitializeOnLoadMethodAttributes (51ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (9ms)
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 878 unused Assets / (207.5 KB). Loaded Objects now: 1485.
+Memory consumption went from 73.5 MB to 73.3 MB.
+Total: 3.988400 ms (FindLiveObjects: 0.104200 ms CreateObjectMapping: 0.035300 ms MarkObjects: 3.623700 ms  DeleteObjects: 0.223800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 877 unused Assets / (168.4 KB). Loaded Objects now: 1485.
+Memory consumption went from 73.9 MB to 73.7 MB.
+Total: 8.569700 ms (FindLiveObjects: 0.230700 ms CreateObjectMapping: 0.095900 ms MarkObjects: 7.964300 ms  DeleteObjects: 0.277200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+Assembly Assembly-CSharp-Editor-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor-firstpass.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-firstpass.dll not valid. Loading of assembly skipped.
+Assembly TestNewCustomAssembly.dll at Library/ScriptAssemblies/TestNewCustomAssembly.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Editor.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Editor.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.Common.Tests.dll at Library/ScriptAssemblies/UnityEditor.UI.Common.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.EditorTests.dll at Library/ScriptAssemblies/UnityEditor.UI.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.UI.Tests.dll at Library/ScriptAssemblies/UnityEngine.UI.Tests.dll not valid. Loading of assembly skipped.
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.891 seconds
+Domain Reload Profiling: 1825ms
+	BeginReloadAssembly (380ms)
+		DisableScriptedObjects (17ms)
+		CreateAndSetChildDomain (41ms)
+	RebuildCommonClasses (90ms)
+	RebuildNativeTypeToScriptingClass (27ms)
+	initialDomainReloadingComplete (113ms)
+	LoadAllAssembliesAndSetupDomain (321ms)
+		LoadAssemblies (484ms)
+		AnalyzeDomain (60ms)
+			TypeCache.Refresh (10ms)
+			BuildScriptInfoCaches (41ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (895ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (244ms)
+			ProcessInitializeOnLoadAttributes (231ms)
+			ProcessInitializeOnLoadMethodAttributes (110ms)
+			AfterProcessingInitializeOnLoad (23ms)
+		AwakeInstancesAfterBackupRestoration (21ms)
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 878 unused Assets / (121.0 KB). Loaded Objects now: 1485.
+Memory consumption went from 73.9 MB to 73.8 MB.
+Total: 6.306600 ms (FindLiveObjects: 0.170200 ms CreateObjectMapping: 0.061200 ms MarkObjects: 5.798700 ms  DeleteObjects: 0.274600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 610.148096 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0003.png
+  importAddress: Guid(71eedbd8df0e97b4d811e28cbb4e2e6d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0003.png using Guid(71eedbd8df0e97b4d811e28cbb4e2e6d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7833b84ee96ef087954720afb290c1fd') in 0.1667329 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f792e6eaa3db285f75b6541a423baaf8 DependenciesID=bd38a893408ab612ea667557dded8897 StaticDependenciesID=c7ebac6a30f3fd2415c793b96ca361df 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0022.png
+  importAddress: Guid(18fd897fde8daf94ca00c1659cd3eb83) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0022.png using Guid(18fd897fde8daf94ca00c1659cd3eb83) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '52969e0b986897941b17621260314f1b') in 0.0097964 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1a60e86dace9284bb5c75e40d304cf1b DependenciesID=1a23c9d4106ad2cfb6c97f70fe84d962 StaticDependenciesID=8bcb1500b4f7a25f38378e014bb9f1be 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000078 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0060.png
+  importAddress: Guid(ee72489edc116e64bb3cea7c83678da5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0060.png using Guid(ee72489edc116e64bb3cea7c83678da5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a3df8379412bfb5b679c04a7752a41d6') in 0.0137456 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=be79c09326d906323af49f2c75548f1d DependenciesID=032ee94c9e17cc8e4a30758679c05d35 StaticDependenciesID=83f5134c85ced29356b0a50252e74436 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000062 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0035.png
+  importAddress: Guid(452b71574bc494f45a330744bbfaae83) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0035.png using Guid(452b71574bc494f45a330744bbfaae83) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1a496d6b3ac73f9c39b5df9ded62d9b3') in 0.0114785 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7c7d0e109e59986c246130bcfce8b63d DependenciesID=77483d41306ae9a924846b0a9e2a1992 StaticDependenciesID=2549481e89a5f4fca99120e99c5df88d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0123.png
+  importAddress: Guid(372fcfccea782ee4bb7818bfe6b3d77e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0123.png using Guid(372fcfccea782ee4bb7818bfe6b3d77e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f4d169f2c928f223d111f5311dc36711') in 0.0114223 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f86510df384f152e985f58a3c5fe494e DependenciesID=a9e06e2cfa794392d0456e0039e5389b StaticDependenciesID=17bce5ebfb98a53d0fa25f9210089707 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000074 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0010.png
+  importAddress: Guid(82d090e13c6f72049a42775998c5a594) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0010.png using Guid(82d090e13c6f72049a42775998c5a594) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd17a4a5b11f1db0673c72731429453a7') in 0.0103361 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bbd054b40bce4e4251e2d348255aff71 DependenciesID=6bad787d4898755d25b8d1a8bcd45499 StaticDependenciesID=48b8f8e9be6b55e65fb0237a15136c82 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0110.png
+  importAddress: Guid(a0ed870989238e045a430fb44efbfb47) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0110.png using Guid(a0ed870989238e045a430fb44efbfb47) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b074fb57b2433143260de9949a0a2675') in 0.0111726 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b81b4a230e0587f7b0becbef83fbd5ec DependenciesID=28c8cd0082bc50e201119475a42aa3ea StaticDependenciesID=751f2043833d2d42fe1ed1746796abf3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000092 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0077.png
+  importAddress: Guid(5c64325cfb8e0c04a8c2d93bb9c7ee16) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0077.png using Guid(5c64325cfb8e0c04a8c2d93bb9c7ee16) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9ab55c835dc0b7e6b47f54099d9cfa8e') in 0.0115518 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=059f4ad6c1b5d75012507db053993031 DependenciesID=f77050b9e653f96cdd6ffe32ef76b820 StaticDependenciesID=fdef906d527508e661ef434d3c2d5f66 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0125.png
+  importAddress: Guid(daaa525f899b6d84396e2d6f7c4ea23d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0125.png using Guid(daaa525f899b6d84396e2d6f7c4ea23d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b0e859fdc100714651837d4d0f28a65c') in 0.009778 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e4fe26393d8e612a69c7c1620e64b5c5 DependenciesID=0b46b42260a86a0fcf645b66c374b585 StaticDependenciesID=3b9dbaf5def2777e49ec796c7ed28805 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000083 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0073.png
+  importAddress: Guid(dd3a4fc71f898d746bb1b9203217cbad) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0073.png using Guid(dd3a4fc71f898d746bb1b9203217cbad) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8594af97b95db9c2fd1efa228508eebe') in 0.0122184 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=29cbd45632fd97bf9b4d32e23ced0ac3 DependenciesID=318466623af89aa97944172d74af5940 StaticDependenciesID=2888fdbaeb93ab39449db8a5d414d0b6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000090 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiled/sampleMap.tmx
+  importAddress: Guid(badb7c7259b8a024e8fb2ac91198cc08) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiled/sampleMap.tmx using Guid(badb7c7259b8a024e8fb2ac91198cc08) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c85f02f7bbd610dd2a43ca2301c0e282') in 0.0062727 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1eedc9a80bf389b2d5139bb2d8f5976b DependenciesID=e90c07c1d7bcae96656c94a45888e202 StaticDependenciesID=db8b124c555c8de70fffe58413b43735 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000129 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0064.png
+  importAddress: Guid(f0737c95040e57b43a19285ef50b762b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0064.png using Guid(f0737c95040e57b43a19285ef50b762b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '837b1356e43f0039e10816db9a9a8602') in 0.0110997 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=65b7cdc3c4e52dd94d4b5487e2e9f2d6 DependenciesID=eb6ba8b6a5857848858a8db5ff5f405a StaticDependenciesID=cf72b9001f466ca7ccd795a25f40f143 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000188 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0005.png
+  importAddress: Guid(933b57cb890f1ed458161d85f7e1ee21) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0005.png using Guid(933b57cb890f1ed458161d85f7e1ee21) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8187afaea885eb1113f7b5078337c55c') in 0.0088487 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=879ed0845d2b641b148d556bef03cdca DependenciesID=22150d5bd2e4de486760c19399fd8b83 StaticDependenciesID=dc034f3daedb91fef8349cbe37993911 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000103 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0034.png
+  importAddress: Guid(b7bc21908ba1197439f7db2163676197) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0034.png using Guid(b7bc21908ba1197439f7db2163676197) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b4c7321283badb4aae4ff2cb59391459') in 0.0099086 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=afa6e9febba1b4632e420ac4c290b574 DependenciesID=0e79d17ade07dbb214f9548e16777016 StaticDependenciesID=957a27cec102e999bd308b168c5d77ea 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000133 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0036.png
+  importAddress: Guid(67f8082f14c4c9e41b3c649db448e1fb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0036.png using Guid(67f8082f14c4c9e41b3c649db448e1fb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fabfdb3d4bedaea3fe561b1aeaef6d58') in 0.0090437 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d20e59ec59fb80c4d164c5167bd07120 DependenciesID=03aa478a9b280b43b1a21798a6ae7fe8 StaticDependenciesID=27b0665662a67e8efc58ce064ef1a4a8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000076 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0067.png
+  importAddress: Guid(4801f4c4aae522540a1363d7c294207e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0067.png using Guid(4801f4c4aae522540a1363d7c294207e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '866532f3782fdf50f4a4666646d69d55') in 0.0112274 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f85136c3bef8b5007564833b9818fe6d DependenciesID=0f7141f02e4f4bdfe476cd65a9411817 StaticDependenciesID=158e8d2e205bba353a67bd58dc9a00ef 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0094.png
+  importAddress: Guid(f8d262abf76d6f64497148b4dec0fba6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0094.png using Guid(f8d262abf76d6f64497148b4dec0fba6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1259d8036353eac78834b7c455418e1c') in 0.012594 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b0a53f925718ba7d303043303e1816b5 DependenciesID=6c2d2755fdbebcd7032c142c7b7d1040 StaticDependenciesID=f2f315ac0de0f4fcf8bec4758be45497 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0116.png
+  importAddress: Guid(c5e6c3d182a48fb41b202d21b0813eb0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0116.png using Guid(c5e6c3d182a48fb41b202d21b0813eb0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'cfd2b53835339ddba6b48eea34b50ed7') in 0.0109476 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bf348fa27378c313552627647f3e12c9 DependenciesID=eca16b7b6dd61a9927c3ea4b2a8581f3 StaticDependenciesID=205551ef8ef0b15c43643990c2fd362a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000080 seconds.
+  path: Assets/kenney_tiny-dungeon
+  importAddress: Guid(8710de5ec4c07244f8159b95d176e32f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon using Guid(8710de5ec4c07244f8159b95d176e32f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e8ba09c5fa19dbdaf38be4501aaf7f85') in 0.004411 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d1e06d1fd80b5168a9a536e2d85f7a4f DependenciesID=6ef28fe01c8dd5530eee8a534513364b StaticDependenciesID=22ab8c7ab7a64b73b0fdb1ae0fef8e6b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000107 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0021.png
+  importAddress: Guid(56fe05811d043484ea456a204dbb842b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0021.png using Guid(56fe05811d043484ea456a204dbb842b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '39de8545df9fa1d3610a82941359fd98') in 0.0111111 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e0bfbbc45dba94a2adee034b22b3ee21 DependenciesID=88c60fcf38c6a9b2f22b382c33e2432f StaticDependenciesID=6b6b50a07f43407761199641b8338633 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000070 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0071.png
+  importAddress: Guid(e7d1ad1fce06915469415f8a60ac8bcb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0071.png using Guid(e7d1ad1fce06915469415f8a60ac8bcb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'af1f47b43e93c36c960ec469fc1cadf8') in 0.0113483 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5ae11d1c28a26e7b0f895136ede1786b DependenciesID=e0f393270ca35e3ac0123c5b2f43dfd3 StaticDependenciesID=7e38293ec29c4de9d07e5bbb118c292a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000077 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0129.png
+  importAddress: Guid(bcb3a71d7e7061b449a26fe0d904fd55) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0129.png using Guid(bcb3a71d7e7061b449a26fe0d904fd55) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5d1c44e4a7130a723a63d459143bbe41') in 0.0129367 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6217703a4885eee18ba3ef18e5943a0c DependenciesID=db77f52983600681fbefd57a861baf2a StaticDependenciesID=99e4ceff90142c1ece91bccc85475e34 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0061.png
+  importAddress: Guid(ce8c1d168ff81514fbb4deb034eac288) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0061.png using Guid(ce8c1d168ff81514fbb4deb034eac288) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '714198e371e0b888d52ba5bd69cec069') in 0.0091752 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2ea51c7ae7bfad5b13044e17dd3b12a0 DependenciesID=657402a1da0aa3311809d77591d02299 StaticDependenciesID=2a20690e26b2f8ca0da44b5f90d86ed1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0099.png
+  importAddress: Guid(9bdefd4c98733154dab426c37ca26f05) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0099.png using Guid(9bdefd4c98733154dab426c37ca26f05) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f6f994eb53780f9743c8b36bd5571cff') in 0.0101942 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d364e4e8575e188336cdcc6d523ad326 DependenciesID=a838f977e689093c94d2741b251abf28 StaticDependenciesID=34684533a2331b45072ef686ae4cde76 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000059 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0097.png
+  importAddress: Guid(91540c31ba8d8ef45a09a67c727d2ea3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0097.png using Guid(91540c31ba8d8ef45a09a67c727d2ea3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '26be2e92c45d48c2ced83e0a360cea73') in 0.0105368 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=462dc1842b8cc2ab5bac41272bc90662 DependenciesID=fe03a60f9a9c23232c6264053c51840b StaticDependenciesID=800855e47d908a9d9752718d9e134fdf 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000089 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0080.png
+  importAddress: Guid(583fdb592a9955041b2240933f9eb53d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0080.png using Guid(583fdb592a9955041b2240933f9eb53d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '15fdb0311ece4696baa4aec3ae6999ee') in 0.0100057 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=194026da9099e5d8e1d65c423249a3f5 DependenciesID=ae1eead53e35a51ca26e20ef86c3f842 StaticDependenciesID=4860f56ace143e426f6f6590231889e6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000082 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0026.png
+  importAddress: Guid(ad867faba29040242b6060e876a3a3db) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0026.png using Guid(ad867faba29040242b6060e876a3a3db) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '958bf7e22cc86bc41d868329e4d24120') in 0.0121881 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c98230f0356172a6cae9d944057bd4b0 DependenciesID=e43fa166a9d5e1182b638143896f1891 StaticDependenciesID=dca7865280d31a2622fa1e4c8c4f9990 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0016.png
+  importAddress: Guid(b670090d8d607754c96d6c5e4608ce4e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0016.png using Guid(b670090d8d607754c96d6c5e4608ce4e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '048e123295b7386cb37d4313be5134ae') in 0.0124324 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d501cd3b3772fc06ab7fdad8c4849612 DependenciesID=20ca2a9f020211c74b2eb994b325aafc StaticDependenciesID=5517d36c75933411a3b6ab93aa9db23d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0079.png
+  importAddress: Guid(b5771bb6cbc397b46894b161d0e0d3f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0079.png using Guid(b5771bb6cbc397b46894b161d0e0d3f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '94782c0324d323a301d72f6a3f798dca') in 0.0113513 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c774ef8dd1525604948abdc5b86771e1 DependenciesID=728832b59ac934e7cb500566aacc6c56 StaticDependenciesID=6838ac839aa28999e12894a01c54edfb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0090.png
+  importAddress: Guid(47e5e3e44058ccb478cbbf235394491b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0090.png using Guid(47e5e3e44058ccb478cbbf235394491b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ee9dcb25ad340b22c85016c680626512') in 0.0139969 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ce7d1d0d0d5e68ac631b2c7264b1425d DependenciesID=da12acc022bf744be360ca1a805288f0 StaticDependenciesID=f5d2e2da6fdda60bcb1c1649183a81dc 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0059.png
+  importAddress: Guid(e9c9cbb9a75d93f428d19f00861b6b29) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0059.png using Guid(e9c9cbb9a75d93f428d19f00861b6b29) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '20ad45f15ac991878c453e1a6e6ddaec') in 0.0110293 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3d30043f8bab1a08dc3c88890a964935 DependenciesID=aaef1e757c7be4bf29b46c9ecc88a413 StaticDependenciesID=1b6eee8eb85719ff18be37205805111d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0001.png
+  importAddress: Guid(3d5fef2bac3affb43b2fc8cbc688390c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0001.png using Guid(3d5fef2bac3affb43b2fc8cbc688390c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e9aa91554298f8a9d2352ddd4c3ddf2e') in 0.0153511 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=17e2fa1d67dd4c9f92d1b18b819b6fa8 DependenciesID=095d31225e0799df77902c5e044c4a6e StaticDependenciesID=57bce47d9804aaeff92e67346b9de37d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0082.png
+  importAddress: Guid(2fff3677f10228e49bccfd8942b0b0b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0082.png using Guid(2fff3677f10228e49bccfd8942b0b0b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '06bd28dcce61e1b72aba473a60b4fb37') in 0.0130975 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ce40fe826c8f9244aa886dce615c9dba DependenciesID=ceacfe6c44fe89745e8d7dc2f542867b StaticDependenciesID=3420460f92fa6ac549ff50887b9f99c2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0037.png
+  importAddress: Guid(325d63c034d8bea42bdce63e5d81be53) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0037.png using Guid(325d63c034d8bea42bdce63e5d81be53) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '05cf94862843e2399c7e731cca22ccac') in 0.0118882 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6a020a8f561dd9219490e8a09c115c90 DependenciesID=51d1cf86a712a3c218e5109759500947 StaticDependenciesID=8f7c8092258c01ff8d59b149d49b103b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000060 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0106.png
+  importAddress: Guid(17e1e63c2cce74e4492c8b909251111b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0106.png using Guid(17e1e63c2cce74e4492c8b909251111b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9d339fbbc34a62869efbec0444550ec9') in 0.010765 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=95d82a9b14a0a8a2501a803a2d7063e1 DependenciesID=dc8ae327f5dd311a5de986778f32e094 StaticDependenciesID=65aa7d18ada0a722ab3b8231b49651e4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0068.png
+  importAddress: Guid(89285d0172943c74183bf2e5c28e5895) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0068.png using Guid(89285d0172943c74183bf2e5c28e5895) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4676fa7bfc90075af7eaad1cbe16e0e0') in 0.0127898 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7df9ef7b4fd565df3517e686b43f5530 DependenciesID=903b2ca233210a438b9f5c08117d3343 StaticDependenciesID=6a7ff16067be8a60861db34e7f019a56 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0115.png
+  importAddress: Guid(bea312b8249149d44a50af6103917504) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0115.png using Guid(bea312b8249149d44a50af6103917504) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0face79eb207d9b215b77da9c5cf4218') in 0.0111722 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=750a8c6cb5f79d1c4d50b88c03e9e2fe DependenciesID=6c27ef1c84f951a3aa6b6caba1494311 StaticDependenciesID=58b4244ecea5f699d40b7a49a9fc99d3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000108 seconds.
+  path: Assets/kenney_tiny-dungeon/Tilemap/tilemap_packed.png
+  importAddress: Guid(8b7259db12abcc04c88a49d540756136) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tilemap/tilemap_packed.png using Guid(8b7259db12abcc04c88a49d540756136) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd67a71280495971b55efa73d50c68bd9') in 0.0099478 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4d786e9105cedbc5d63566659f292e96 DependenciesID=dabdb467a0a76aed954bed03ad0ef11d StaticDependenciesID=09f1cb6484a026f19a2a4546486b2b61 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0057.png
+  importAddress: Guid(b4b855f57500dda42b2c1500001b438b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0057.png using Guid(b4b855f57500dda42b2c1500001b438b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3b24451087403d9f7d18eaa7fca4fc0b') in 0.010821 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b3c6622ba9915f87fc631c62f4834797 DependenciesID=90ba75d894c7845e8ed9d7297fc7e1a9 StaticDependenciesID=2f02aef5058847d16500f40c003e1711 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000086 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0070.png
+  importAddress: Guid(599a1faa12741a1489e2c1ed17d7cb98) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0070.png using Guid(599a1faa12741a1489e2c1ed17d7cb98) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3846391a108f91ce0ddf54ed9d088b99') in 0.0087785 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f39ba4172ad161784f682896574e39e9 DependenciesID=63e71aba27e505502f8a90fc94a5f8bc StaticDependenciesID=12e74c079103eb7c06b1f09e54c7d25d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0039.png
+  importAddress: Guid(2a44cb2cd9a68264f82ab7a1255bbad3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0039.png using Guid(2a44cb2cd9a68264f82ab7a1255bbad3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e57a229175e027c2da716fcc5837b1f5') in 0.0115768 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a25334dc0d99895a15686e3811a0fb9f DependenciesID=8aed07af38df27deb455a51c01379d4c StaticDependenciesID=d4e6fcaedf4a81a7262c3605cf09229d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000100 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0128.png
+  importAddress: Guid(e38930ea232fe2f4bbde7a5516c5272f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0128.png using Guid(e38930ea232fe2f4bbde7a5516c5272f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ba6d8ad9b95fbeb5b2a35f8e36ebc640') in 0.0079444 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dd20eddeb2a082828f1557223a520ed3 DependenciesID=e083bea5fb86c0d1c048d8539e65af9e StaticDependenciesID=51e3c3ab33f9eefd2b6a5f0acd4d0b49 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000076 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0041.png
+  importAddress: Guid(7b1f0c4962ca871429ccf729c7ec822f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0041.png using Guid(7b1f0c4962ca871429ccf729c7ec822f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '89bbe39c97d795993ce2a9f1c092407e') in 0.0117313 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5eb9647a2b1a17d042057ab32e7d2e32 DependenciesID=07044a06c63951a7e98a3ea09909bd10 StaticDependenciesID=c643c3a44da2c8ccc75fa39f7d843d75 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000083 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0011.png
+  importAddress: Guid(61bef6e5a0930f84a9f1029a34f6dd0a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0011.png using Guid(61bef6e5a0930f84a9f1029a34f6dd0a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '227164ed5ebdcb4e4c2daabd3531d5e8') in 0.0097748 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=623a83bbd4004c556742e9b6a5aa8ba8 DependenciesID=325b9e72c9a37756baca18ce555db5a3 StaticDependenciesID=eff44ae3be02bf68d6168d79c196130d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000119 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0081.png
+  importAddress: Guid(ef27089ca20a1024fb72fd840f8415c7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0081.png using Guid(ef27089ca20a1024fb72fd840f8415c7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '896d2cd495877ab0ecb922456a8d5b47') in 0.0080061 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1d858fead1b3005bdc97c9dccfd2c3ad DependenciesID=4c1f0ab6a448b6a7838ba1d1cfdd53fd StaticDependenciesID=5fb6645dd92040ff4a7e0b3847d9637c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0014.png
+  importAddress: Guid(9fe3ca7d59f433a4eaaf100c21912503) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0014.png using Guid(9fe3ca7d59f433a4eaaf100c21912503) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0b620d30b5ff6a2eaf55a9f207406577') in 0.0129966 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c26ba026cd6e6fe8df17ecebe1366c33 DependenciesID=7ab88d3c24e6dbe40faa147b4f8a648d StaticDependenciesID=7e51d53f5aed08dc5aef82d7ecdd4e8d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000111 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0098.png
+  importAddress: Guid(b2f47eacca25b6c48a9c5afb617cd6f8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0098.png using Guid(b2f47eacca25b6c48a9c5afb617cd6f8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4e466489c53c60e5713976bd01d70712') in 0.0124079 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=562c4fbec375e0dd7afee9d4d08267a3 DependenciesID=209c9820d4bbb7e30bd0394285dccf25 StaticDependenciesID=e06d28b82b0afc2aa67c2e2300b24bf3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000078 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0038.png
+  importAddress: Guid(30fa69eef5c7e14439855e1412b84f45) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0038.png using Guid(30fa69eef5c7e14439855e1412b84f45) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '84d37105ba1643ddf72e3620c99a6aa9') in 0.0116143 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a1aa4cd6886a4c191d63503b681c8201 DependenciesID=3960b27bc573ca8974c4b020ec61b7c0 StaticDependenciesID=bc2f49444f6d6ce8b9e2f4d800d2fa16 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0131.png
+  importAddress: Guid(b0357047f5e953442b6a53e29d33189a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0131.png using Guid(b0357047f5e953442b6a53e29d33189a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ac9199b700e6d29b7a623ea5fecfd982') in 0.0117993 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d39ef2dcc3913e63d9e646878c4afd74 DependenciesID=a5a77be2c69e633334ea77058cada104 StaticDependenciesID=6c43229828c721ed3ad27df54035996f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiled
+  importAddress: Guid(9d0e668b9328cb04aaab91d11865b78b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiled using Guid(9d0e668b9328cb04aaab91d11865b78b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3092c329b93b3c73a356a3a37f8ad76c') in 0.004495 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=15f3d426fa027df7ed7ee158f1e710e6 DependenciesID=b53a0612dd894e2aef72f4864bd234b3 StaticDependenciesID=28ef76d217550e37c0ac1c210cc5e0de 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000091 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0109.png
+  importAddress: Guid(ac15aa91842293a4e958d5ea9ef6e9aa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0109.png using Guid(ac15aa91842293a4e958d5ea9ef6e9aa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4c78bf88eaea6580d1de8e79b0be1418') in 0.0143017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=127b3268f8af5b65d21c31e4279de744 DependenciesID=0de67f8f150fac115536e2ec25ca698f StaticDependenciesID=faab231c20ca5be64048042811063237 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000137 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0009.png
+  importAddress: Guid(4158690b2fe1cde4d8bb825a354f5661) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0009.png using Guid(4158690b2fe1cde4d8bb825a354f5661) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c284eb69dfe2a40949050677f0940f5a') in 0.0095279 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1e92de3eb44c5baa48052cfbf1beebf5 DependenciesID=dbef921d879e916ec392b565cb6aca97 StaticDependenciesID=226e62f2fb7fe8ec9e3722b6650225f8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000122 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0085.png
+  importAddress: Guid(d1e0843695352e246b9ea4844097a3ca) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0085.png using Guid(d1e0843695352e246b9ea4844097a3ca) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a1aede38e4f3e91c2e7530d98598a03e') in 0.0118676 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8cae74cf1ffb578994b842a750c4fe93 DependenciesID=46f872aaaf5b6887faa0cd9eaa56d4af StaticDependenciesID=69152512cd403832e4b1d52c774428a8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0113.png
+  importAddress: Guid(c51bbc417d8de174e86679a55828a04e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0113.png using Guid(c51bbc417d8de174e86679a55828a04e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '14186a512677f22639334bfbbe1d58a9') in 0.0087246 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ce4e86c6df8d3dc73e94f3d2351e32bc DependenciesID=8adac142823ac7c596b2e23dc1ffc889 StaticDependenciesID=6fa6f279cefab8f9fc2159e43f5f118e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000100 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0093.png
+  importAddress: Guid(fd5cf31691f86c04585063d68e0cc925) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0093.png using Guid(fd5cf31691f86c04585063d68e0cc925) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4d6ea32256212cdbff553393c0befe41') in 0.0121179 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b4be3d5c74353dec79a16cb78d481d62 DependenciesID=12256060dc77450f4d92223186480b08 StaticDependenciesID=3ae55761bd317acc8eb242e53e501cf2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000112 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0030.png
+  importAddress: Guid(8aec3c0a13909cc40b48ad476e09f38a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0030.png using Guid(8aec3c0a13909cc40b48ad476e09f38a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2c069b2aa0b14aa383db55756d4bdff7') in 0.0098927 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4f97f62bb7be073db9fea993430f5cf6 DependenciesID=d4bd657a733ce0bcdf92ec0e4fc6b5b6 StaticDependenciesID=266cf4abc28e8c21882f8a368680ab1f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000073 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0051.png
+  importAddress: Guid(02ef052c701d346408d49e067288cdec) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0051.png using Guid(02ef052c701d346408d49e067288cdec) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '32e281637b4c24b856ef13532aab9b45') in 0.0106716 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=86ad1a2f476543864af37b9cbfe2d3de DependenciesID=2e7296866d05f55c15cbcaf8d9a07111 StaticDependenciesID=d9417daa1317c2cbb53a3c60999f79db 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000084 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0008.png
+  importAddress: Guid(17164220aafcf514382efd79703382e7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0008.png using Guid(17164220aafcf514382efd79703382e7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '047133ff8d2981207d612b64181577ab') in 0.0119336 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5da1eca8c22f550fca0d6e70cf91427f DependenciesID=9e88a1da24d23720009ce9a42a655bfc StaticDependenciesID=4491e1cb38fe4a79fb9f6c596289fe84 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0046.png
+  importAddress: Guid(b9e41b620106af04aae25a80fe852dd7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0046.png using Guid(b9e41b620106af04aae25a80fe852dd7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0dd669908251d476599a5e09952ecad8') in 0.0094958 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9a918fabc60b61765dd55179107ae090 DependenciesID=3256abfa024e2f2f23ab61179fc1d334 StaticDependenciesID=2c9f45ca2358b7bc042c6bcd40b55415 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000088 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0095.png
+  importAddress: Guid(fdf9709ebeffcc8459f4a47fd29983d3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0095.png using Guid(fdf9709ebeffcc8459f4a47fd29983d3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f29867bb2455b72e1a3fb969badfd10d') in 0.0103199 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d9224ec8aa14ce7635dbc424d9213876 DependenciesID=c2e68bb40426686c66bf938d346d2fab StaticDependenciesID=2733af2b2869f9240535a0ca065a21d4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000097 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0083.png
+  importAddress: Guid(3e16fe18060b0f847a6945c2073a9e1f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0083.png using Guid(3e16fe18060b0f847a6945c2073a9e1f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '86e238a2c2f749ef33ad3ce110311286') in 0.0106489 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f4b2e13610543edc73d2de04afbbd00d DependenciesID=0aed11649f13f5f9551cdf9ba50bfd19 StaticDependenciesID=64563068a5e506eaef04bd9d9a79b680 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000107 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0075.png
+  importAddress: Guid(2faade17e3ebe894d8446335406e0fef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0075.png using Guid(2faade17e3ebe894d8446335406e0fef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1e51f1e0fae7b6e0e4c2d9171b9c532d') in 0.0134619 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a0ca6f4d911e6bdc4e5812d8bca9ade7 DependenciesID=21c4c3209a2a3875a4d34f803c1e75dd StaticDependenciesID=811ed671b8acefabe71ad6e1c0e75dcc 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles
+  importAddress: Guid(445aa5b5923ea114c98e5e3dc2f797c1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles using Guid(445aa5b5923ea114c98e5e3dc2f797c1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '93684ab2bbeb005c2ae80d2196d14c94') in 0.0045251 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=82ca34a30db0b310cd6e450f69fca93c DependenciesID=15b34feb87a061efc19639dfa96f505d StaticDependenciesID=c9066048eb57d05095fc15cea8a5aa66 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0074.png
+  importAddress: Guid(2217b09510e446f468d0d482b37a1a48) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0074.png using Guid(2217b09510e446f468d0d482b37a1a48) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '26bfa983fb9053dc558943d91e55121a') in 0.0114869 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=db31782f0657066e1e024de1d074d9a0 DependenciesID=963f8e98bac6b6c55d68add550cb365a StaticDependenciesID=6eb6cacc818646462251bb5d91761714 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000070 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0013.png
+  importAddress: Guid(ad8e0615195653f4d8dffb93cb531f67) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0013.png using Guid(ad8e0615195653f4d8dffb93cb531f67) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e29ed9b85b1323da1bbcfa570a1a95ab') in 0.012047 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e64a0d1d91fac7f11b4957245a59ad1c DependenciesID=1d8c0fe92a50222b4aec9949cbf2d229 StaticDependenciesID=e6decbf7275a88ac094b082af70f45d0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000079 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiled/sampleSheet.tsx
+  importAddress: Guid(bcfc90c250c06d94e852cb861ad79ef0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiled/sampleSheet.tsx using Guid(bcfc90c250c06d94e852cb861ad79ef0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3cbfe6e852bbde57da7b9d5fc95ac328') in 0.0048214 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c471b90a92fd942558543cb6c02b2e4d DependenciesID=2d0b6f129e3bd94699be0cb038cb8ae5 StaticDependenciesID=223fb9b65f2ac91a50e8dd703add3808 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000113 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0124.png
+  importAddress: Guid(69aa5068f9e858e40977a2cce05124ed) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0124.png using Guid(69aa5068f9e858e40977a2cce05124ed) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7fc91f929b17a1b612363942c96b2db3') in 0.0125765 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2c22d0988e7e0e8a464acad3bcb07ace DependenciesID=1de48f617789c45044929fc88555d56a StaticDependenciesID=e2ef854d6433a9cd61fbcccdd7113821 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000102 seconds.
+  path: Assets/kenney_tiny-dungeon
+  importAddress: Guid(8710de5ec4c07244f8159b95d176e32f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon using Guid(8710de5ec4c07244f8159b95d176e32f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '8434951d44f4946e8d18c599741a95e1') in 0.0008195 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a2a1165b0b90c221f6ba9c67b00472c5 DependenciesID=961347041ba7ad1d1cf8d988d81e2a05 StaticDependenciesID=d85eda89d916ede33dcfc38858031686 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000104 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0004.png
+  importAddress: Guid(68a2085de363193429cb9e637a083a45) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0004.png using Guid(68a2085de363193429cb9e637a083a45) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '74fbeddae42896747f589227b33cf70e') in 0.0086983 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3062d7d9aaad291e15c813dd8f8ac3bb DependenciesID=21378f83bba619d7695cc56f4a039aa3 StaticDependenciesID=f65455bfdf9f5dde5afb2bd127e0eee3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000126 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0017.png
+  importAddress: Guid(00040970b5a1bbf41bac1f430d385bcf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0017.png using Guid(00040970b5a1bbf41bac1f430d385bcf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '18386e65c87215cfb1b52fe3e7821c6b') in 0.0099747 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=668c7bb53e2b827f1ffcef744ce853cb DependenciesID=1f31c15d31465a495972bae8889a0f6c StaticDependenciesID=455bb53c96c7ea1592122d8abcf71142 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0117.png
+  importAddress: Guid(0e1970821c60a124ea9715b067479304) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0117.png using Guid(0e1970821c60a124ea9715b067479304) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9f16b9d732dc3fdd55c962922e2023b4') in 0.0085258 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1d106aecba887ef56e5462d6f7acb798 DependenciesID=8d3de7fa42c1a630c2c39c4d20edc2f4 StaticDependenciesID=b81b5424b7aa50b88cc9e9a587813059 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000104 seconds.
+  path: Assets/kenney_tiny-dungeon/Tilemap/tilemap.png
+  importAddress: Guid(c04506efe9f1afd43b6b9527936feb0a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tilemap/tilemap.png using Guid(c04506efe9f1afd43b6b9527936feb0a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '584757fd610922da8a6441531d63bc28') in 0.0125084 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=73df308605d2ae30dde37ee8271a24d4 DependenciesID=f029fe8f3873aa2eb5bacdb8eb1fbf65 StaticDependenciesID=f8a286a49912f902c1414235b7bc0e44 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0107.png
+  importAddress: Guid(12eba6802738e8a4f941b368212b8aed) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0107.png using Guid(12eba6802738e8a4f941b368212b8aed) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e3dc0679be2fba377029d21650ad304e') in 0.0101471 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8d2d64f4e30750e68b8bf4ea9260701a DependenciesID=d2c6f1e8c545269966a48d55583786c3 StaticDependenciesID=37b8317d951969721160b7f1585e9d8a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000065 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0111.png
+  importAddress: Guid(fc6a440c88b271746bbb447b2fe658a9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0111.png using Guid(fc6a440c88b271746bbb447b2fe658a9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '538b7e8cc783320af1b09c096a561401') in 0.007625 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9d02582b77786dba3186e29651b3e3a7 DependenciesID=6ddeb36a6ad107c18d7301b5fb9afa7e StaticDependenciesID=c8960572462cc99f004fe6001a178e10 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.026969 seconds.
+  path: Assets/kenney_tiny-dungeon/Sample.png
+  importAddress: Guid(5bdc438ee1edfc8408ee4e5595f42401) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Sample.png using Guid(5bdc438ee1edfc8408ee4e5595f42401) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '73bc79c4b4222d480b2edd6474c56424') in 0.0870961 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0ae59508d4fcbdd333d0413cfe59c841 DependenciesID=9a5420387e07afdece37f524a37917ba StaticDependenciesID=14f0d5535d23adcc5f5c5ed59f8a560f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 26.356802 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0003.png
+  importAddress: Guid(71eedbd8df0e97b4d811e28cbb4e2e6d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0003.png using Guid(71eedbd8df0e97b4d811e28cbb4e2e6d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '0305ae9b9e88f4136f2ededf35e66c90') in 0.0115576 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=301abb77ab92bf0c6e233fd0fc33d1b0 DependenciesID=8d562460b1ff01988c391649880c5690 StaticDependenciesID=45d494c7320cb1d45f9a14f5d15be6a1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0005.png
+  importAddress: Guid(933b57cb890f1ed458161d85f7e1ee21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0005.png using Guid(933b57cb890f1ed458161d85f7e1ee21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '446502ee979082da35a52e465ba3e798') in 0.0090293 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bb8db25c219b7ecd5523c3dedb2afa73 DependenciesID=ebd51cbd17915caf6bd18b102f554f35 StaticDependenciesID=782ff592d9a10f6e81185d5509d5a9c6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000101 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0020.png
+  importAddress: Guid(8c9f0676143148849be08d39f3637aee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0020.png using Guid(8c9f0676143148849be08d39f3637aee) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '62498bedf0db78564436bf32963acc6c') in 0.010301 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=735b21f1fa586e90cc35bc8bb0c37a03 DependenciesID=7c665e7d69800a6f3b925cd2f14d523c StaticDependenciesID=269067b77601b0bef2f4492038d18b2a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0029.png
+  importAddress: Guid(dc80f3c66107ddd4dacab89e044f226e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0029.png using Guid(dc80f3c66107ddd4dacab89e044f226e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '9ba1d60c2f1bc43de2994c9930cc9bf4') in 0.0120161 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2b33741995b19a3fc753c534eeacc0df DependenciesID=1377676f0f49d56f197f24a478678910 StaticDependenciesID=ec0a5307c760e18e6066083734bfb079 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0016.png
+  importAddress: Guid(b670090d8d607754c96d6c5e4608ce4e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0016.png using Guid(b670090d8d607754c96d6c5e4608ce4e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '4b61e9f7b092e46609f0f8c9855f6bba') in 0.0119875 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e4120f8936dd62505d85bc59b19eddd8 DependenciesID=29c8c2e4f5081d65d127a95ed21d3bad StaticDependenciesID=74a8b877206295b5e6fd7ecba0d985c7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000113 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0042.png
+  importAddress: Guid(70bb0e73b385fd9478576d28f59a8378) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0042.png using Guid(70bb0e73b385fd9478576d28f59a8378) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'cddff65672d7cbf49f48aa0052a96ca1') in 0.0084638 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6db10c06692041ca9949a266dbf4b193 DependenciesID=2c5952edd0183a77187f7a8a46bb3156 StaticDependenciesID=1ef9ba2de3dd18ed03187e98bab8e072 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0054.png
+  importAddress: Guid(15b9bfb62960e804d9ce42f0aa0ebe3c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0054.png using Guid(15b9bfb62960e804d9ce42f0aa0ebe3c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '63c7b959656ed74e348a4368f2fab858') in 0.0083148 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=85a10847bfa716442a025e38bc9ebb4d DependenciesID=2aa8923866bda09ae0ec5225d3692085 StaticDependenciesID=38cfc08eec16e270b178c43e5e5ddde8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0034.png
+  importAddress: Guid(b7bc21908ba1197439f7db2163676197) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0034.png using Guid(b7bc21908ba1197439f7db2163676197) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '29c8e5a3ae96ad2183e724f08ee371c2') in 0.010103 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2e2c576437e2b6c8a34d9e28d249e0ae DependenciesID=83f8a6e950706e0f987adfb6264b787c StaticDependenciesID=2b5256b4371cbcd42f326b33873f5db7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0038.png
+  importAddress: Guid(30fa69eef5c7e14439855e1412b84f45) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0038.png using Guid(30fa69eef5c7e14439855e1412b84f45) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '92ae33bbe175634b7e9dc90a0fea4508') in 0.0213909 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=97568639a10595857566defa6283d17a DependenciesID=169bf1aae181732cef8ceb50b468ca4d StaticDependenciesID=69895e109318b748f672dba4953f2a17 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0010.png
+  importAddress: Guid(82d090e13c6f72049a42775998c5a594) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0010.png using Guid(82d090e13c6f72049a42775998c5a594) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'e7df8dab000d10e3394d2440350e4900') in 0.0379014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7e0d44097a5b7fad36f124754c1a9d11 DependenciesID=2aa5d497576c5669607b24aab3f1f11c StaticDependenciesID=acdb00c39fd4c311f1bbc5173084e1de 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0049.png
+  importAddress: Guid(1770735aca3b5eb498d8854028f62aeb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0049.png using Guid(1770735aca3b5eb498d8854028f62aeb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '18cea9564ffef05bc1cdfbd8f0f15c8e') in 0.0329472 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ed1fbd954c4a8c1729a71055d5d0c7ac DependenciesID=35612b5ac1c59e2d1740f9eef61cc918 StaticDependenciesID=bddf56c377e45d96622593311ab4cc6e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0030.png
+  importAddress: Guid(8aec3c0a13909cc40b48ad476e09f38a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0030.png using Guid(8aec3c0a13909cc40b48ad476e09f38a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'b58a6402c11929d0598703e72b82cf14') in 0.0486534 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=66d2b9c3445d922abdff0a355b6d02cb DependenciesID=47e78286e5188f8d0ec249f825135a31 StaticDependenciesID=e54d86f4e23ace2fcb2472c84a2b110c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0014.png
+  importAddress: Guid(9fe3ca7d59f433a4eaaf100c21912503) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0014.png using Guid(9fe3ca7d59f433a4eaaf100c21912503) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'f6d79b80abd911ac29ee701b2c08b757') in 0.0510476 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=55ca74bdef30c377d5b1337fcb64f625 DependenciesID=a81749d70ac9c29025271794a9340435 StaticDependenciesID=a59926416576b93027db4e87a3fc8f9c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0011.png
+  importAddress: Guid(61bef6e5a0930f84a9f1029a34f6dd0a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0011.png using Guid(61bef6e5a0930f84a9f1029a34f6dd0a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '166e8d8a10b79447fe97c46b169f475e') in 0.0110349 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e350809f1acab29095c0d11d5966f04a DependenciesID=6bbde6765419d8f6d65fb6c83455e886 StaticDependenciesID=73d80297b1582b6d3c3a5f22ffad9396 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000118 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0056.png
+  importAddress: Guid(a85ea8782775f6f4a8b2f854807baf71) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0056.png using Guid(a85ea8782775f6f4a8b2f854807baf71) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '8a8ca4e5626e6c3d4d238287d0f4156b') in 0.0097094 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9c0aab1e8cfff9c77355694881096bc6 DependenciesID=4bc8fbfb3a2bdc8efb25bb7a3be723fb StaticDependenciesID=82c7715e9e8341091127058c6952efe3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0022.png
+  importAddress: Guid(18fd897fde8daf94ca00c1659cd3eb83) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0022.png using Guid(18fd897fde8daf94ca00c1659cd3eb83) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '063f4f9b6f3ef3a8e7d4888030bb9281') in 0.007586 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=77aad2e735a54facc1f8c586a5830db4 DependenciesID=e772a7955cb73c1053700613a537f3ec StaticDependenciesID=3dba2ac6bbf40915a4c683035052d65a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.485422 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0060.png
+  importAddress: Guid(ee72489edc116e64bb3cea7c83678da5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0060.png using Guid(ee72489edc116e64bb3cea7c83678da5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'fb9eb4fd662a3709f279b8d0032b98c6') in 0.0157667 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=45f9f886a440c3330a034dd04a309cc4 DependenciesID=1eeee5148e591704d19ff2bb72a5fec0 StaticDependenciesID=eea821078ea0c3e51750462351461f87 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0068.png
+  importAddress: Guid(89285d0172943c74183bf2e5c28e5895) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0068.png using Guid(89285d0172943c74183bf2e5c28e5895) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'ab2cda874a7fef30aaf7d0028cedf88d') in 0.0147712 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=13a74a6bfcc38969ed354f2ee6735c80 DependenciesID=7a2a876e50ff7bad0238fe1bc0f452d6 StaticDependenciesID=6fc11b598e6788739c0981dd58eb1dae 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000088 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0062.png
+  importAddress: Guid(422a0bea264cf194694875ec16db76d5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0062.png using Guid(422a0bea264cf194694875ec16db76d5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '52f19525d5ef68a8fd94958ceebff3c5') in 0.0101724 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d00ed4dd6ea623a52669b257d630b4bc DependenciesID=db359b89d2094b9efcd5b7b3b0673f7e StaticDependenciesID=d473443acd219a9b30df0aee52954f3d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.019899 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0074.png
+  importAddress: Guid(2217b09510e446f468d0d482b37a1a48) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0074.png using Guid(2217b09510e446f468d0d482b37a1a48) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'f4a065c489197d68f0826aed6c56df01') in 0.0054078 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3b1f4be92983650d85889d031c4bb6b3 DependenciesID=5648b969a7eaa350ff0e839004cd7dc7 StaticDependenciesID=c8bff1b5cf6296309e61d6826d4c597a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0078.png
+  importAddress: Guid(fbb84579e2d9b1e4fb48baa31fb0921b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0078.png using Guid(fbb84579e2d9b1e4fb48baa31fb0921b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '9f9d2f63deb46ed4461f74478e0c60df') in 0.0072172 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cef582ca3b86af850c65c7f8000724b9 DependenciesID=9248832df70c245d1d7058c601a7ff89 StaticDependenciesID=eeff791eebe25904dcd10957ced18b1f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0076.png
+  importAddress: Guid(4bf3fe08e1113ef438bda6ccc3608aab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0076.png using Guid(4bf3fe08e1113ef438bda6ccc3608aab) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'f1e342d6f180c7de69c0b87453954a1a') in 0.0064009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7edd36072886dab698deb54f071c82d3 DependenciesID=639b90b7ce37a8c6ca86a6526964a511 StaticDependenciesID=64024b3a557d81cfaf3acd039ad485a2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.015589 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0088.png
+  importAddress: Guid(8dc9f5bf73a3ebb419f63046123c05d5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0088.png using Guid(8dc9f5bf73a3ebb419f63046123c05d5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '8dd2e110b4773f9b023825e156bb2596') in 0.0057377 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c0f6d5716de09b8a15c5ba46c96d99d7 DependenciesID=4086ef6093f62c0a656223cfbe793d82 StaticDependenciesID=da9cd637e7c451df80468d37178add38 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0096.png
+  importAddress: Guid(8fd7cb4bb6c676e42909572e2997f372) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0096.png using Guid(8fd7cb4bb6c676e42909572e2997f372) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '6ee9e567437a09ab46a9d22e4656465a') in 0.0052789 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e3516bda66f4b9d10e6bbb9a9dc878ed DependenciesID=62694bef1d18efebe0f5a02b5c4b0d31 StaticDependenciesID=d5c8ee2acd7b3bc50e8c974145f832e1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0093.png
+  importAddress: Guid(fd5cf31691f86c04585063d68e0cc925) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0093.png using Guid(fd5cf31691f86c04585063d68e0cc925) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'c6f5f331e2181767ffe3f8f1d85f66e2') in 0.0065071 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=64850fe7bc5292b1b6956c02554e9494 DependenciesID=e938189090698d008229e915fc7be6c9 StaticDependenciesID=8eab6bf8c1267d37fc5f847e99630eb2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.492164 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0102.png
+  importAddress: Guid(9038e22e55133ac418b6e05a3ab8602b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0102.png using Guid(9038e22e55133ac418b6e05a3ab8602b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '78d1dcc459564f7caa9baf07ab4ae3b4') in 0.0173041 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d81d4def3fbb45ed0012798cda4fae2a DependenciesID=d03cfe5163f1e679fc4416c88c759e62 StaticDependenciesID=deec4a92b08e45977726438fb1447e70 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000074 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0111.png
+  importAddress: Guid(fc6a440c88b271746bbb447b2fe658a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0111.png using Guid(fc6a440c88b271746bbb447b2fe658a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '051b58e66cd92069097ce8753dd42883') in 0.0200032 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ce1b6c12bc9a018eda13e17d078cf008 DependenciesID=f05fadc789763d4c5ed37df0bbd39fd9 StaticDependenciesID=3e6a99ac0cbb3bce4dde7c3ebc58fe76 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0109.png
+  importAddress: Guid(ac15aa91842293a4e958d5ea9ef6e9aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0109.png using Guid(ac15aa91842293a4e958d5ea9ef6e9aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'd7c6544eb5de17604f003ee36d4817a7') in 0.0126849 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=02bd27e76d6a825a91c876c5e13c9272 DependenciesID=21a580e9a934a7fbc12967ee3f35540a StaticDependenciesID=3e70d08082f6bb6bdc0344f5f7a12aba 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.006474 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0116.png
+  importAddress: Guid(c5e6c3d182a48fb41b202d21b0813eb0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0116.png using Guid(c5e6c3d182a48fb41b202d21b0813eb0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '07502b99f8fdd5284fb9e2ef4416211e') in 0.0141479 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5d93e0d24fa501312e34dec46ed80328 DependenciesID=7190ded0a0902863b101f9a51cbba931 StaticDependenciesID=7b8248372918a02d5d6da26c6eb421e3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0124.png
+  importAddress: Guid(69aa5068f9e858e40977a2cce05124ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0124.png using Guid(69aa5068f9e858e40977a2cce05124ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'ca5061dd66ae6fa0e086805423a91655') in 0.0107611 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=99ab28f0649360c0e4b7c704041cfd94 DependenciesID=8cb8ce345b78cbcdf75e405bf878f093 StaticDependenciesID=29850660596e0e142f64e25bb816d2f0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.029375 seconds.
+  path: Assets/kenney_tiny-dungeon/Tiles/tile_0130.png
+  importAddress: Guid(48bdc92bded9d3743bced1343d1ae743) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/kenney_tiny-dungeon/Tiles/tile_0130.png using Guid(48bdc92bded9d3743bced1343d1ae743) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '4d65133369f61275113b0455f0863985') in 0.0067348 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a040e2b2868e71af13b01fcb051e1118 DependenciesID=cd8c935a94b0603bccbb53d00ff142bf StaticDependenciesID=cd8214e93d1bf3810ad24f67ac78450d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
